@@ -8,28 +8,28 @@
       "targetFolder": "config",
       "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/config.zip",
       "size": 1132049,
-      "sha256": "8313CE43A11537A80F706DF332545837FE4CE43555CC57738B333DEF9F6388DB"
+      "sha256": "561ecc248d3ec53e50070526d06cd71f444170fc1bc58e322e4d19fac02fd955"
     },
     {
       "name": "kubejs.zip",
       "targetFolder": "kubejs",
       "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/kubejs.zip",
       "size": 6563168,
-      "sha256": "00334A2B06DE430A6EFDF9F456F366A017161F5143EB7963F645542677DBB0C8"
+      "sha256": "1da5f9097b3b42613cd15e8c67ed170e4ecfca51bd21f943830db170678564a2"
     },
     {
       "name": "mods.zip",
       "targetFolder": "mods",
       "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/mods.zip",
       "size": 531685263,
-      "sha256": "225F2AB9CB70BF27F7227B2BAF41337346CFD1FF1B8DB81F7390AE6781BEBE00"
+      "sha256": "c07f2a3703a5e267c48ef7019a55e1aed2b5dc96dab9f88050889e5caf774020"
     },
     {
       "name": "resourcepacks.zip",
       "targetFolder": "resourcepacks",
       "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/resourcepacks.zip",
       "size": 20887398,
-      "sha256": "483DAC1760AA32DA4DD6FD4D2F9867678FD8D314D520DD43976E524A5F4B709F"
+      "sha256": "56bc679c9c902983c5a8bb8df5144e34197e3ce897e744c92bffe4a289969e4d"
     }
   ]
 }
