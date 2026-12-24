@@ -1,35 +1,35 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minecraft": "1.20.1",
   "forge": "47.4.0",
   "archives": [
     {
       "name": "config.zip",
       "targetFolder": "config",
-      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/config.zip",
-      "size": 1132049,
-      "sha256": "561ecc248d3ec53e50070526d06cd71f444170fc1bc58e322e4d19fac02fd955"
+      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.1.0/config.zip",
+      "size": 1030380,
+      "sha256": "b53a065b79090a91eff40c40f7d3c67da9fe7b1d61f498015051c783d0e6a230"
     },
     {
       "name": "kubejs.zip",
       "targetFolder": "kubejs",
-      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/kubejs.zip",
-      "size": 6563168,
-      "sha256": "1da5f9097b3b42613cd15e8c67ed170e4ecfca51bd21f943830db170678564a2"
+      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.1.0/kubejs.zip",
+      "size": 6673119,
+      "sha256": "b41d83468626b62961554a28a8f394562647ee3c8a893537111365fc574fe6cc"
     },
     {
       "name": "mods.zip",
       "targetFolder": "mods",
-      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/mods.zip",
-      "size": 531685263,
-      "sha256": "c07f2a3703a5e267c48ef7019a55e1aed2b5dc96dab9f88050889e5caf774020"
+      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.1.0/mods.zip",
+      "size": 531715000,
+      "sha256": "51a258d3b062e2a025a02e1974eeb858bc829241de343256dca5f31eeb9511d7"
     },
     {
       "name": "resourcepacks.zip",
       "targetFolder": "resourcepacks",
-      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.0.0/resourcepacks.zip",
-      "size": 20887398,
-      "sha256": "56bc679c9c902983c5a8bb8df5144e34197e3ce897e744c92bffe4a289969e4d"
+      "url": "https://github.com/ratmirratmir398-stack/astralzone-modpack/releases/download/v1.1.0/resourcepacks.zip",
+      "size": 20887604,
+      "sha256": "39ff529cb374882a6b04b9745181d1dce634f53ad9441429eabe615eb518f3e5"
     }
   ]
 }
